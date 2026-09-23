@@ -1,0 +1,173 @@
+.imgforge-app {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.imgforge-sidebar {
+  flex: 0 0 320px;
+  min-width: 0;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+.imgforge-field {
+  margin-bottom: 16px;
+}
+
+.imgforge-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.imgforge-field select,
+.imgforge-field textarea,
+.imgforge-field input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.imgforge-field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.imgforge-vars {
+  margin-bottom: 16px;
+  padding: 14px 14px 4px;
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+}
+
+.imgforge-vars-title {
+  margin: 0 0 12px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #50575e;
+}
+
+.imgforge-var {
+  margin-bottom: 12px;
+}
+
+.imgforge-vars .imgforge-var:last-child {
+  margin-bottom: 4px;
+}
+
+.imgforge-generate-btn {
+  width: 100%;
+  text-align: center;
+}
+
+.imgforge-status {
+  margin-top: 12px;
+  min-height: 20px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.imgforge-status.is-error {
+  color: #d63638;
+}
+
+.imgforge-status.is-success {
+  color: #00a32a;
+}
+
+.imgforge-canvas {
+  flex: 1 1 420px;
+  min-width: 320px;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.imgforge-placeholder {
+  text-align: center;
+  color: #8c8f94;
+}
+
+.imgforge-placeholder .dashicons {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+}
+
+.imgforge-placeholder.is-loading .dashicons {
+  animation: imgforge-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes imgforge-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.imgforge-result {
+  width: 100%;
+  text-align: center;
+}
+
+.imgforge-image-frame {
+  display: inline-block;
+  max-width: 100%;
+  background: #fff;
+  padding: 8px;
+  border: 1px solid #dcdcde;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.imgforge-image-frame img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.imgforge-actions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .imgforge-sidebar,
+  .imgforge-image-frame {
+    background: #1e1e1e;
+    border-color: #3c434a;
+  }
+
+  .imgforge-canvas,
+  .imgforge-vars {
+    background: #2c3338;
+    border-color: #3c434a;
+  }
+
+  .imgforge-vars-title {
+    color: #c3c4c7;
+  }
+}
